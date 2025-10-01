@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header,footer{
+    background-color: lightseagreen;
+    color: white;
+    text-align: center;
+    padding: 1em , 0;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.item {
+    background-color: rgb(222, 140, 140);
+   
+  
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
+@media (min-width:600px){
+    .grid{
+        grid-template-columns: 1fr 1fr 1fr ;
+    }
+     header, footer {
+    font-size: 18px;
+    
+  }
+
+  main {
+    padding: 10px;
+  }
+    
+}
+
+@media (min-width:900px){
+    .grid{
+        grid-template-columns: 1fr 1fr 1fr 1fr ;
+    }
+
+}
+

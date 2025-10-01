@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+   padding: 0;
+ 
+}
+
+/* navbar */
+
+.bgimg{
+    background-image: url("https://img.freepik.com/premium-photo/group-business-people-working-meeting-dark-interior_438099-28944.jpg?w=996");
+    background-size: cover;
+    height: 100vh;
+}
+.navbar {
+    height: 50px;
+    font-size: 20px;
+    padding: 10px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar img {
+    width: 60px;
+    height: 40px;
+}
+.navbar ul {
+    margin-top: 20px;
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    
+}
+.navbar li {
+    color:white;
+    cursor: pointer;
+}
+
+.navbar li:hover {
+    color:#e84118;
+}
+
+.btn1{
+    background-color: #43ba7f;
+   padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    display: inline-block;
+    border-radius: 5px;
+    height: auto;
+    cursor:pointer ;
+}
+.btn1:hover{
+    background-color:#22c573 ;
+}
+
+
+/* Content */
+
+.content h1{
+  
+    height: 480px;
+    width: 100%;
+    color: #e84118;
+    display: flex;
+    padding: 80px;
+   font-size: 56px;
+   margin-bottom: -300px;
+}
+
+.content p {
+    font-size: 18px;
+    padding: 80px;
+    margin-top: -350px;
+    color:white;
+    text-align: justify;
+}
+.buttons{
+    display: flex;
+     padding: 12px 30px;
+     margin-left: 40px;
+    gap: 10px;
+}
+.buttons button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    display: inline-block;
+    border-radius: 5px;
+    cursor:pointer ;
+}
+.btn2{
+    background-color: #43ba7f;
+}
+.btn2:hover{
+    background-color: #22c573;    
+}
+.btn3{
+    background-color: #f35c36;
+}
+.btn3:hover{
+    background-color: #df370e;
+}
+
+
+
+/* divs */
+
+.divs{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 40px;
+   margin-top: 80px;
+}
+.div1{
+    width: 500px;
+    height: 100px;
+    margin: 30px 0px 0px;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow:0px 0px 15px  rgba(0, 0, 0, 0.2);
+    color: black;
+}
+.div1:hover{
+    background-color: rgb(225, 243, 250);
+    box-shadow:10px 10px 15px  rgba(0, 0, 0, 0.9);
+}
+.div2{
+width: 500px;
+    height: 100px;
+    margin: 30px 0px 0px;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow:0px  0px 15px  rgba(0, 0, 0, 0.2);
+    color: black;
+}
+.div2:hover{
+    background-color:  rgb(225, 243, 250);
+    box-shadow:10px 10px 15px  rgba(0, 0, 0, 0.9);
+}
+.next{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 40px;
+   margin-top: 20px;
+}
+
+
+
+/* Contact */
+
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    height: 500px;
+ background-image: url("http://wallpapercave.com/wp/CnXQLcu.jpg");
+    gap: 70px;
+    
+}
+.contact img{
+    height: 400px;
+    width: 450px;
+}
+
+/* form */
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    gap: 20px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow:10px 10px 10px 10px rgba(0, 0, 0, 0.5) ; 
+}
+.form input,textarea{
+    width: 300px;
+    padding: 6px;
+    border-radius: 10px;
+    border: 2px solid black;
+
+}
+.form button{
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4) ;
+    background-color: #2980b9;
+}

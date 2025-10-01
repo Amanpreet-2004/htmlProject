@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.bgimg{
+    background-image: url("https://wallpaperaccess.com/full/2579546.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.nav h2{
+    margin-left: 90px;
+    font-size: 30px;
+    color: white;
+}
+.nav h2:hover{
+    color: #a4c639;
+    cursor: pointer;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: white;
+    font-size: 20px;
+    margin-right: 90px;
+}
+.nav ul:hover{
+color: #a4c639;
+cursor: pointer;
+
+}
+.nav1{
+    background-color: #a4c639;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+  
+    height: 50px;
+    margin-bottom: -30px;
+}
+.nav1 h3{
+    color: white;
+}
+.nav1 ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+img{
+    height: 30px;
+    width: 30px;
+}
+
+.header h2{
+    margin-left: 140px;
+    margin-top: 50px;
+    font-size: 25px;
+    color: #a4c639;
+}
+
+.header h1{
+     margin-left: 140px; 
+     margin-top: 10px;
+     color: white;
+     font-size: 40px;
+}
+.header p{
+     margin-left: 140px;
+     font-size: 18px;
+     color: white;
+     margin-top: 20px;
+     line-height: 25px;
+}
+.header button{
+    margin-left: 140px;
+    margin-top: 40px;
+    background-color: #6b8907;
+    padding: 10px;
+    color: white;
+    font-size: 18px;
+    border-radius: 20px;
+}
+.header button:hover{
+    background-color:#a4c639;
+    color:white;
+}
+.head{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 150px;
+    background-color: #a4c639;
+}
+.head h3{
+    color: white;
+    font-size: 30px;
+}
+.head span{
+    color: white;
+    font-size: 18px;
+}
+.head button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    font-size: 18px;
+}
+.head button:hover{
+    background-color: white;
+    color: #a4c639;
+    cursor:pointer;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+
+
+.heading h2{
+ color: black;
+ font-size: 40px;
+}
+span{
+    color:#a4c639;
+}
+.text{
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    margin-top: 10px;
+
+}
+
+.blog{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin :60px;
+     gap: 20px;
+}
+.blog1{
+    
+    background-color: rgb(235, 230, 230);
+    height: 450px;
+    width: 380px;
+}
+.blog1 img{
+    height: 250px;
+    width: 380px;
+}
+.blog1 h4{
+    font-size: 20px;
+    font-weight: 700;
+   margin-left: 15px;
+    margin-top: 15px;
+}
+
+.blog p{
+    line-height: 20px;
+    padding: 15px;
+}
+button{
+    background-color: #a4c639;
+    font-size: 16px;
+
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    margin-left: 15px;
+}
+button:hover{
+    background-color: white;
+    color: #a4c639;
+    cursor: pointer;
+}
+
+/* bgimg2 */
+.bgimg2{
+    background-image: url("https://d1csarkz8obe9u.cloudfront.net/posterpreviews/abstract-dark-zoom-background-design-template-f54139f332826b0cc414a57084af5a0a_screen.jpg?ts=1619098493");
+    height: 100vh;
+    background-size: cover;
+    margin-top: 15%;
+}
+.divs{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color:white;
+    padding: 10%;
+
+}
+.div1 h1{
+    margin-bottom: 25px;
+    font-size: 40px;
+    font-weight: 700;
+}
+.div1 h5,p{
+    font-size: 18px;
+    line-height: 30px;
+}
+.div1 button{
+    margin-top: 60px;
+}
+.div2{
+    display: flex;
+    
+    align-items: center;
+    gap: 20px;
+}
+.box1{
+    text-align: center;
+    background-color: rgba(250, 250, 250, 0.1);
+    padding: 45px 45px 45px 45px;
+    margin: 15px;
+
+}
+.box1 span,h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+}
+.imge{
+    height: 400px;
+    width: 500px;
+}
+ .imge img{
+    height: 400px;
+    width: 500px;
+}
+.about1{
+    height: 400px;
+    width: 500px;
+   
+    background-color: lightgray;
+}
+.about1 h3, h2, p{
+    padding-left: 20px;
+}
+.about1 h3{
+    margin-top: 30px;
+    font-size: 20px;
+}
+.about1 h2{
+margin-top: 10px;
+    font-size: 40px;
+}
+.about1 p{
+    font-size: 16px;
+}
+.btn4{
+margin-top: 20px;
+}
+
+.aboutus{
+padding: 20px;
+    height:70vh;
+  text-align: center;
+  background-color: lightgray;
+}
+
+
+ .test h1{
+    margin-top: 100px;
+    text-decoration: underline;
+}
+
+.boxes{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap:30px;
+    margin-top: 40px;
+}
+ .box{
+  background-color: rgb(235, 232, 232);
+    height: 230px;
+    width: 500px;
+    border-radius: 10px;
+}
+.box:hover{
+    box-shadow: 4px 4px 4px black;
+    cursor: pointer;
+}
+
+.box2{
+   
+     background-color: rgb(235, 232, 232);
+    height: 230px;
+    width: 500px;
+      border-radius: 10px;
+}
+.box2:hover{
+    box-shadow: 4px 4px 4px black;
+    cursor: pointer;
+}
+ h4,h3{
+    margin-top: 10px;
+   
+ }
+ p{
+    margin-top: 10px;
+ }
+h3{
+    font-size: 30px;
+}
+
+@media (max-width:800px){
+    .bgimg{height: fit-content;background-size: 100% 100%}
+    .bgimg2{height: fit-content;background-size: 100% 100%}
+}
+

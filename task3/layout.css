@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* //navbar */
+.bgimg1{
+    background-image: url("http://2.bp.blogspot.com/-WsKq345U9bU/UaxglymueQI/AAAAAAAAkE0/JMWctIeiBWE/s1600/Abstract+Water+HD+wallpapers+26.jpg");
+    height: 100vh;
+    background-size:100% 100% ;
+}
+.nav1{
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.nav1 ul{
+    display: flex;
+    list-style: none;
+    color: white;
+    gap: 25px;
+    margin-right: 20px;
+    font-size: 18px;
+}
+.nav1 ul li:hover{
+    cursor: pointer;
+    color: skyblue;
+}
+.nav1 h2{
+    margin-left: 40px;
+    font-size: 30px;
+     display: flex;
+    color: white;
+    gap: 25px;
+}
+.nav1 h2:hover{
+    color: skyblue;
+    font-size: 35px;
+}
+   
+
+/* header */
+.header h1{
+    margin: 80px;
+    font-size: 50px;
+    color: white;
+}
+.header p{
+    margin-top: -30px;
+     margin-left: 80px;
+    font-size: 18px;
+    color: white;
+}
+.text{
+    display: flex;
+    gap: 20px;
+    margin-left: 70px;
+    margin-top: 60px;
+}
+.text h5{
+    font-size: 18px;
+    color: white;
+}
+.text1{
+    display: flex;
+    gap: 20px;
+    margin-left: 70px;
+    margin-top: 30px;
+}
+.text1 h5{
+    font-size: 18px;
+    color: white;
+}
+img{
+    height: 20px;
+    width: 30px;
+    align-items: center;
+}
+
+/* button */
+.header button{
+    margin:80px;
+    margin-top: 60px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+   color: skyblue;
+    border: none;
+    box-shadow: 4px 4px 4px 6px rgba(246, 243, 243, 0.9);
+    display: inline-block;
+    height: auto;
+    cursor: pointer;
+}
+ button{
+    background-color: transparent;
+    color:white;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+button:hover{
+box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
+}
+span{
+    color:skyblue;
+}
+
+
+
+@media screen and (max-width:1039px){
+     .bgimg1{height: fit-content;}
+     .nav1{ text-align: center;}
+     
+}
+
+@media screen and (min-width:701) and (max-width:900px){
+     .bgimg1{height: fit-content;}
+     .nav1{ text-align: center;}
+     
+}
+
+@media screen and (min-width:400px) and (max-width:700px){
+   .bgimg1{height: fit-content;}
+    .nav1{display: inline-block; text-align: center;}
+    .nav1 ul{gap: 15px;}
+}
+
+@media screen and (min-width:0px)and (max-width:400px){
+    .bgimg1{height: fit-content;}
+    .nav1{display: inline-block; text-align: center;}
+.nav1 ul{gap:0px;}
+}

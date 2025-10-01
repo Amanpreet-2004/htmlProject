@@ -1,0 +1,31 @@
+/* .user h1{color:blue;}
+.user p{color:green;}
+.student h1{color:orange;}
+.user button{background-color: red;}
+#wel h2{color: blue;}
+#wel p{color: red;} */
+
+*{
+    margin:0;
+    padding:0;
+}
+.navbar{
+    height:60px;    
+    background-color: pink;
+    color:black;
+}
+
+
+.navbar ul{
+    display: flex;
+    justify-content: space-evenly;
+    
+    gap: 50px;
+    
+   list-style: none;
+}
+.navbar ul li{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}

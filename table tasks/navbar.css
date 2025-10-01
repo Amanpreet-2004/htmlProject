@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.nav{
+    height: 60px;
+    background-color: #05c46b;
+}
+
+.nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+.nav ul li{
+    color: white;
+    margin-top: 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.nav ul li:hover{
+color:#C4E538;
+cursor: pointer;
+text-decoration: underline;
+}
+
+.head h1{
+    color:#C4E538 ;
+display: flex;
+margin-top:30px;
+display:inline-block;
+margin-top: 10px;
+}
+
+.head{
+    background-color:#1e272e ;
+    text-align: center;
+    height:190px;
+}
+
+.head button {
+    margin: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    color: black;
+    cursor: pointer;
+}
+
+.btn1 {
+  background-color:#12CBC4 ;
+}
+.btn{
+    background-color: #C4E538;
+}
+
+.body{
+   
+    display: flex;
+   justify-content:space-evenly;
+    text-align: center;
+}
+
+
+h2{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+
+.images img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+} 
+
+.btns{
+    background-color: #C4E538;
+    margin-top: 5px;
+    padding: 4px 5px;
+    cursor: pointer;
+}
+.body h4{
+    font-size: 15px;
+}
+ 
+
+
+
+
+
+
+
+
+/* .parent img{height:300px;width:300px;}
+.parent{display:flex;justify-content: space-evenly;text-align: center;}  */

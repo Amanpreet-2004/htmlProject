@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.header{
+    text-align: center;
+} 
+h1{
+   color: black;
+    padding: 50px;
+    
+}
+p{
+    color:black;
+    font-size: 20px;
+    text-align: center;
+
+}
+.header img {
+   height: auto;
+   margin: 20px auto;
+   border-radius: 10px;
+}
+
+
+@media screen and (max-width:1300px){
+
+    body{background: linear-gradient(red,yellow,green);}    
+    .header img{width: 70%;}
+}
+
+@media screen and (max-width:800px){
+    body{background: linear-gradient(red,yellow);}
+}
+@media screen and (max-width:400px){
+    body{background: linear-gradient(blue,pink,green,yellow)}
+}

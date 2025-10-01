@@ -1,0 +1,282 @@
+/* navbar */
+.bg1{
+    
+    width: 100%;
+}
+body{
+  overflow-x: hidden;
+}
+.bg{
+    background-color:#d1ccc0;
+    padding: 10px;
+   
+}
+.imge{
+    height: 50px;
+    width: 60px;
+    
+}
+.text{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+
+
+.font{
+    text-align: center;
+    margin-top: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+.box{
+
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+   box-shadow: 4px 4px 4px 4px rgba(0,0,0,0.6);
+    
+
+    
+}
+
+
+.title{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.gap{
+    gap: 70px;
+}
+.carousel-control-prev{
+    margin-left: -50px;
+}
+.carousel-control-next{
+    margin-right: -50px;
+}
+.h1{
+    font-style: italic;
+    color: white;
+}
+.gallery{
+     display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    padding: 10px;
+    max-width: 1200px;
+    margin: auto;
+}
+.gallery:hover{
+    cursor: pointer;
+}
+.item img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+ box-shadow: 4px 4px 4px 4px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease;
+}
+
+
+@media (max-width: 992px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+}
+
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media (max-width: 400px) {
+  .gallery {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+
+.container {
+  padding: 20px;
+}
+
+
+.rounded-circle {
+  border: 2px solid black; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  object-fit: cover;
+}
+
+
+.rounded-circle:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 2px 2px 2px black;
+}
+.box1{
+
+  height: 350px;
+}
+
+.imges{
+  width: 100%;
+  height: 350px;
+  
+}
+.bgimg{
+  background-image: url("https://flyingarchitecture.com/storage/images/4235/1206_Ash_Sand_Preview_0002_Ash-Sand-Lyon_specular.jpg");
+  background-size: 100% 100%;
+}
+.top{
+  margin-top: 60px;
+   
+}
+
+.font {
+  font-family: "Satisfy", cursive;
+  font-weight:bold;
+  font-size:50px;
+  font-style: normal;
+  
+}
+
+
+.pg {
+  font-family: "Linden Hill", serif;
+  margin-top: 10px;
+  font-size: 30px;
+  font-weight: 500;
+  font-style: italic;
+}
+.pg1{
+  font-family: "Linden Hill", serif;
+  font-weight: 300;
+  font-size: 27px;
+  font-style: italic;
+}
+.pg2{
+  font-family: "Linden Hill", serif;
+  margin-top: 10px;
+  font-weight: 300;
+  font-size: 25px;
+  font-style: italic;
+}
+h4{
+  margin-top: 45px;
+  font-family: "Croissant One", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: underline;
+}
+.h1{
+  margin-top: 45px;
+  font-family: "Croissant One", serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.icon{
+  width: 150px;
+  height: 150px;
+  margin-top: 20px;
+  border-radius: 10%;
+  border: 1px solid black;
+  margin-bottom: 20px;
+}
+.icon:hover{
+ 
+  cursor: pointer;
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.8);
+}
+.h3{
+  margin-top: 45px;
+  font-family: "Croissant One", serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.head{
+  font-family: "Croissant One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    height: 500px;
+
+    
+    
+}
+.contact img{
+    height: 500px;
+    width: 550px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    gap: 20px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow:10px 10px 10px 10px rgba(0, 0, 0, 0.5) ; 
+}
+.form input,textarea{
+    width: 100%;
+    padding: 6px;
+    border-radius: 10px;
+    border: 2px solid black;
+
+}
+.form button{
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4) ;
+    
+}
+.bgimg2{
+ position: relative; 
+ height: 600px;
+  background-image: url("https://www.pisopak.com/wp-content/uploads/2023/01/Wall-panel-Brushed-gray.jpg");
+   background-size: 100% 100%;
+    background-position: center;
+}
+
+
+.bgimg3{
+ position: relative; 
+ height: 600px;
+  background-image: url("https://png.pngtree.com/background/20230617/original/pngtree-interior-design-of-a-minimalist-working-room-in-3d-picture-image_3699831.jpg");
+   background-size: 100% 100%;
+    background-position: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

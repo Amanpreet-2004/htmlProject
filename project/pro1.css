@@ -1,0 +1,65 @@
+.container-fluid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: inherit;
+    
+}
+body{
+  overflow-x: hidden;
+}
+.font{
+    
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font {
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.font{
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.pg{
+    font-size: 20px;
+  font-family: "Original Surfer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.pg2{
+    
+  font-family: "Original Surfer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.head{
+  font-family: "Croissant One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bgimg{
+  background-image: url("https://flyingarchitecture.com/storage/images/4235/1206_Ash_Sand_Preview_0002_Ash-Sand-Lyon_specular.jpg");
+  background-size: 100% 100%;
+}
+.form{
+  border: 2px solid black;
+  border-radius: 10px;
+  height: 300px;
+ 
+  box-shadow:10px 10px 10px 10px rgba(0, 0, 0, 0.5) ;
+}
+input{
+ width: 200px;
+text-align: center;
+border-radius: 10px;
+    
+    
+   
+}
